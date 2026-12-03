@@ -1,0 +1,9 @@
+{
+  "name": "negishon",
+  "version": "1.0.0",
+  "description": "Website accessibility checker for the Israeli standard SI 5568, with a Hebrew report",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

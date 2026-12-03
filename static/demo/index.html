@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta http-equiv="refresh" content="600">
+<!-- A fictional bakery site with accessibility problems on purpose, for the Negishon demo. -->
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Arial, sans-serif; background: #FFF8F0; color: #4A3B2C; text-align: right; }
+  a:focus, button:focus, input:focus { outline: none; }
+  .top { display: flex; justify-content: space-between; align-items: center; padding: 16px 40px; background: #FFE9D6; }
+  .logo { font-size: 28px; font-weight: bold; color: #D9822B; }
+  .menu a { margin: 0 12px; color: #8A6E55; text-decoration: none; }
+  .search { border: 0; background: #F4C8A0; width: 40px; height: 40px; border-radius: 50%; }
+  .promo { background: #F9D8E4; color: #E9A6BE; padding: 8px; font-weight: bold; }
+  .hero { display: flex; gap: 30px; align-items: center; padding: 50px 40px; }
+  .hero-title { font-size: 46px; font-weight: bold; color: #5A3E22; }
+  .hero p { color: #BFAE9C; font-size: 18px; }
+  .cakes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 20px 40px; }
+  .cake { background: #fff; border-radius: 18px; padding: 16px; text-align: center; }
+  .price { color: #D8C7B5; font-size: 15px; }
+  .btn { display: inline-block; background: #F7B27A; color: #fff; padding: 10px 20px; border-radius: 20px; text-decoration: none; }
+  table { margin: 20px 40px; background: #fff; border-collapse: collapse; }
+  td { padding: 8px 16px; border-bottom: 1px solid #F1E2D2; }
+  .news { padding: 30px 40px; background: #FFE9D6; }
+  .news input { padding: 10px; border: 1px solid #E8CDB4; border-radius: 10px; width: 260px; }
+  footer { padding: 24px 40px; display: flex; gap: 14px; background: #5A3E22; }
+  footer a { color: #6E5238; }
+  .social { display: inline-flex; width: 34px; height: 34px; border-radius: 50%; background: #F7B27A; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <span class="logo">מאפיית הדבש 🍯</span>
+    <div class="menu"><a href="#cakes">עוגות</a><a href="#hours" tabindex="2">שעות פתיחה</a><a href="#news">מבצעים</a></div>
+    <button class="search">🔍</button>
+  </div>
+  <marquee class="promo">מבצע! 1+1 על כל עוגות השמרים עד סוף החודש</marquee>
+
+  <div class="hero">
+    <div>
+      <h1 class="hero-title">עוגות ביתיות באהבה</h1>
+      <p>אופים כל בוקר מחדש, עם חמאה אמיתית ובלי קיצורי דרך.</p>
+      <a class="btn" href="#cakes">לחצו כאן</a>
+    </div>
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='240'%3E%3Crect width='360' height='240' rx='24' fill='%23FFD9B8'/%3E%3Crect x='90' y='110' width='180' height='90' rx='16' fill='%23C98A5A'/%3E%3Crect x='90' y='92' width='180' height='30' rx='14' fill='%23FFF3E6'/%3E%3Ccircle cx='180' cy='78' r='14' fill='%23E5486A'/%3E%3C/svg%3E" width="360" height="240">
+  </div>
+
+  <h4 id="cakes" style="padding:0 40px;font-size:30px">העוגות שלנו</h4>
+  <div class="cakes">
+    <div class="cake"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='130'%3E%3Crect width='200' height='130' rx='16' fill='%23F9D8E4'/%3E%3Ccircle cx='100' cy='70' r='40' fill='%235A3E22'/%3E%3C/svg%3E" width="200" height="130"><div>עוגת שוקולד</div><div class="price">₪89</div></div>
+    <div class="cake"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='130'%3E%3Crect width='200' height='130' rx='16' fill='%23DCEFFF'/%3E%3Ccircle cx='100' cy='70' r='40' fill='%23F4C8A0'/%3E%3C/svg%3E" alt="IMG_2231.jpg" width="200" height="130"><div>עוגת גבינה</div><div class="price">₪95</div></div>
+    <div class="cake"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='130'%3E%3Crect width='200' height='130' rx='16' fill='%23D4F4E3'/%3E%3Ccircle cx='100' cy='70' r='40' fill='%23E5486A'/%3E%3C/svg%3E" width="200" height="130"><div>טארט תותים</div><div class="price">₪110</div></div>
+  </div>
+
+  <h2 id="hours" style="padding:0 40px">שעות פתיחה</h2>
+  <table>
+    <tr><td>יום</td><td>שעות</td></tr>
+    <tr><td>א׳ עד ה׳</td><td>07:00 עד 19:00</td></tr>
+    <tr><td>שישי</td><td>06:30 עד 14:00</td></tr>
+  </table>
+
+  <video autoplay loop width="320" height="180" style="background:#FFE9D6;margin:10px 40px;border-radius:16px"></video>
+  <iframe src="about:blank" width="320" height="180" style="border:0;background:#F9D8E4;margin:10px 40px;border-radius:16px"></iframe>
+
+  <div class="news" id="news">
+    <h4>הרשמה למבצעים</h4>
+    <input type="email" placeholder="האימייל שלך" id="mail">
+    <input type="text" placeholder="שם" id="mail">
+    <a class="btn" href="#news">שליחה</a>
+  </div>
+
+  <footer>
+    <a href="#">תקנון</a>
+    <a href="#">צור קשר</a>
+    <a class="social" href="https://instagram.com"><svg width="34" height="34"><circle cx="17" cy="17" r="8" fill="#fff"/></svg></a>
+    <a class="social" href="https://facebook.com"><svg width="34" height="34"><rect x="11" y="9" width="12" height="16" rx="3" fill="#fff"/></svg></a>
+  </footer>
+</body>
+</html>
