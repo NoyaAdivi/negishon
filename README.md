@@ -1,178 +1,199 @@
+<div>
+
 <p align="center">
-  <a href="https://negishon.vercel.app"><img src="docs/readme/banner-en.svg" width="100%" alt="Negishon: is your website accessible to everyone? Hebrew accessibility reports for the Israeli standard SI 5568"></a>
+  <a href="https://noyaadivi.github.io/negishon/"><img src="docs/readme/banner-en.svg" width="100%" alt="Negishon: A website accessibility checker, by the Israeli standard"></a>
 </p>
 
 <p align="center"><a href="README.he.md"><img src="docs/readme/lang-he.svg" height="44" alt="לגרסה בעברית"></a></p>
 
 <p align="center">
-  <a href="https://negishon.vercel.app"><img src="https://img.shields.io/badge/Try_it_live-D9F3E7?style=for-the-badge&logo=vercel&logoColor=1F7350" alt="Try it live"></a>
-  <a href="#run-locally"><img src="https://img.shields.io/badge/Quick_start-FFD5C9?style=for-the-badge&logo=nodedotjs&logoColor=A8483A" alt="Quick start"></a>
-  <a href="https://github.com/NoyaAdivi/negishon/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download_ZIP-DAD5FF?style=for-the-badge&logo=github&logoColor=5548C8" alt="Download ZIP"></a>
-  <a href="#how-it-works"><img src="https://img.shields.io/badge/How_it_works-FBD5E0?style=for-the-badge&logo=googlechrome&logoColor=A03A5C" alt="How it works"></a>
+  <a href="https://noyaadivi.github.io/negishon/"><img src="https://img.shields.io/badge/Live_site-D4EBFB?style=for-the-badge&logo=googlechrome&logoColor=1B2D5C" alt="Live site"></a>
+  <a href="#how"><img src="https://img.shields.io/badge/How_it_works-DCF5EC?style=for-the-badge&logo=githubpages&logoColor=22745A" alt="How it works"></a>
+  <a href="#run-locally"><img src="https://img.shields.io/badge/Run_it_yourself-EFEBFD?style=for-the-badge&logo=rocket&logoColor=5A4FC0" alt="Run it yourself"></a>
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/negishon?color=DAD5FF&labelColor=5548C8" alt="License"></a>
-  <a href="https://github.com/NoyaAdivi/negishon/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/NoyaAdivi/negishon/tests.yml?branch=main&label=tests&labelColor=1F7350" alt="Tests"></a>
-  <a href="https://github.com/NoyaAdivi/negishon/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/negishon?color=FFD5C9&labelColor=A8483A" alt="Last commit"></a>
-  <a href="#tech-stack"><img src="https://img.shields.io/badge/dependencies-0-D9F3E7?labelColor=1F7350" alt="Zero dependencies"></a>
+  <a href="https://github.com/NoyaAdivi/negishon/deployments"><img src="https://img.shields.io/badge/GitHub_Pages-live-DCF5EC?labelColor=22745A&logo=githubpages&logoColor=white" alt="GitHub Pages"></a>
+  <a href="https://github.com/NoyaAdivi/negishon/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/negishon?color=D4EBFB&labelColor=1B2D5C" alt="Last commit"></a>
+  <a href="https://github.com/NoyaAdivi/negishon/search?l=javascript"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/negishon?color=EFEBFD&labelColor=5A4FC0" alt="Top language"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-FDE8EC?labelColor=B2465E" alt="MIT"></a>
 </p>
 
-<h3 align="center">Paste a URL, get a Hebrew report: what breaks the Israeli accessibility standard and exactly how to fix it.</h3>
+<h3 align="center">A website accessibility checker, by the Israeli standard ♿</h3>
 
 <p align="center">
-  Every business website in Israel must meet SI 5568 (WCAG 2.0 AA with Israeli additions) and publish an accessibility statement.<br>
-  Negishon ("accessible" in Hebrew, the friendly version) renders the real page, runs <b>24 checks</b>, scores it,<br>
-  shows each problem <b>right on the page</b>, gives before and after code, and drafts the legal statement for you.
+  Negishon checks a website against <b>the Israeli standard SI 5568</b> (WCAG 2.0 level AA)<br>and returns <b>a clear report</b>: a score, what fails, <b>exactly where on the page</b>,<br>and a <b>before and after</b> code example for every fix.
 </p>
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><a href="#what-it-checks"><b>✅ 24 checks</b></a><br><sub>SI 5568 part 1</sub></td>
-    <td align="center" width="25%"><a href="#how-it-works"><b>🎨 Real rendering</b></a><br><sub>measures true colors</sub></td>
-    <td align="center" width="25%"><a href="#highlights"><b>📜 Statement</b></a><br><sub>generator built in</sub></td>
-    <td align="center" width="25%"><a href="#tech-stack"><b>📦 0 packages</b></a><br><sub>plain JS and Node</sub></td>
+    <td align="center" width="25%"><a href="rules.js"><b>🔍 24 rules</b></a><br><sub>from the Israeli standard</sub></td>
+    <td align="center" width="25%"><a href="rules.js"><b>🎨 Real contrast</b></a><br><sub>on the rendered page</sub></td>
+    <td align="center" width="25%"><a href="app.js"><b>🛠️ How to fix</b></a><br><sub>code before and after</sub></td>
+    <td align="center" width="25%"><a href="app.js"><b>📈 History</b></a><br><sub>see progress</sub></td>
   </tr>
 </table>
 
-<p align="center"><a href="https://negishon.vercel.app"><img src="docs/images/report.jpg" width="100%" alt="Negishon report for a demo bakery site: score ring, severity counters, issue cards and a live preview"></a></p>
+<p align="center">
+  <a href="https://noyaadivi.github.io/negishon/"><img src="docs/social/negishon-github-en.png" width="100%" alt="Negishon: A website accessibility checker, by the Israeli standard"></a>
+</p>
 
-<a name="highlights"></a>
-## ✨ Highlights
+<p align="center">
+  <a href="https://noyaadivi.github.io/negishon/"><img src="docs/social/screenshot.png" width="100%" alt="Negishon screens, in light and dark mode"></a>
+</p>
+
+<a name="what"></a>
+<p align="center"><a href="#how"><img src="docs/readme/what-en.svg" width="100%" alt="What is Negishon"></a></p>
 
 <table>
   <tr valign="top">
-    <td width="33%">
-      <p><b>🔍 Scan anything</b></p>
+    <td valign="top" width="33%">
+      <p><b>🔍 What is checked</b></p>
       <ul>
-        <li><b>A live URL</b> through a small safe proxy</li>
-        <li><b>Pasted HTML</b> for sites that are not online yet</li>
-        <li><b>An .html file</b> by drag and drop</li>
-        <li><b>A demo site</b> full of planted problems</li>
+        <li><a href="rules.js"><b>Accessibility statement</b></a> (regulation 35)</li>
+        <li>Alt text, labels, button and link names</li>
+        <li><b>Color contrast</b> from computed colors</li>
+        <li>Phone zoom, headings, language and direction</li>
+        <li>Keyboard, focus, media and motion</li>
       </ul>
     </td>
-    <td width="33%">
-      <p><b>📋 A report people can act on</b></p>
+    <td valign="top" width="33%">
+      <p><b>🌐 Three ways to check</b></p>
       <ul>
-        <li><b>Score, verdict and severity</b> (critical to minor)</li>
-        <li><b>Why it matters</b> and <b>how to fix</b>, in Hebrew</li>
-        <li><b>Before and after code</b> with a copy button</li>
-        <li><b>👁️ Show on page:</b> highlights the element in a live preview</li>
-        <li><b>PDF export</b> and <b>Markdown for developers</b></li>
+        <li><a href="app.js"><b>A website address</b></a> through a proxy</li>
+        <li><b>Paste HTML</b> code</li>
+        <li><b>An HTML file</b> from your computer</li>
+        <li>A <b>demo site</b> broken on purpose</li>
       </ul>
     </td>
-    <td width="33%">
-      <p><b>⚖️ Built for Israeli law</b></p>
+    <td valign="top" width="33%">
+      <p><b>📋 A clear report</b></p>
       <ul>
-        <li>Checks for the <b>accessibility statement</b> (regulation 35)</li>
-        <li>Israeli additions: <b>headings</b> and <b>captions</b> at AA</li>
-        <li>Detects <b>overlay plugins</b> and explains their limits</li>
-        <li><b>📜 Statement generator</b> filled from the report</li>
-        <li><b>Manual checklist</b> for what no robot can test</li>
+        <li>A <a href="app.js"><b>0 to 100 score</b></a> and a verdict</li>
+        <li>Severity for each issue: critical, serious, moderate, minor</li>
+        <li>Filter by status and category</li>
+        <li>A link to the full W3C guideline</li>
+      </ul>
+    </td>
+  </tr>
+  <tr valign="top">
+    <td valign="top" width="33%">
+      <p><b>🔒 Safe</b></p>
+      <ul>
+        <li>The page renders in a <a href="app.js"><b>sandboxed iframe</b></a></li>
+        <li><b>No script</b> from the checked site runs</li>
+        <li>Pasted code never leaves the device</li>
+      </ul>
+    </td>
+    <td valign="top" width="33%">
+      <p><b>🎓 Guide</b></p>
+      <ul>
+        <li>What <a href="app.js"><b>the law</b></a> requires</li>
+        <li>Why <b>an overlay is not enough</b></li>
+        <li>Links to the Commission, WCAG and NVDA</li>
+      </ul>
+    </td>
+    <td valign="top" width="33%">
+      <p><b>♿ Accessible itself</b></p>
+      <ul>
+        <li><a href="noya-kit.js"><b>A draggable accessibility button</b></a></li>
+        <li><b>Dark mode</b>, Hebrew and English</li>
+        <li>The <a href="styles.css"><b>Nestly</b></a> design</li>
+        <li><a href="faq.js"><b>A searchable FAQ</b></a></li>
       </ul>
     </td>
   </tr>
 </table>
 
-<p align="center"><a href="https://negishon.vercel.app"><img src="docs/images/show.jpg" width="49%" alt="Show on page: a low contrast element highlighted in the preview"></a> <a href="https://negishon.vercel.app/#/statement"><img src="docs/images/statement-dark.jpg" width="49%" alt="Accessibility statement generator in dark mode"></a></p>
+<a name="how"></a>
+<p align="center"><a href="#tech-stack"><img src="docs/readme/how-en.svg" width="100%" alt="How it works"></a></p>
 
-<a name="what-it-checks"></a>
-## ✅ What it checks
-
-| Area | Checks |
-| --- | --- |
-| ⚖️ Law | accessibility statement, overlay plugins |
-| 🖼️ Images and media | missing alt, meaningless alt, video captions, autoplaying sound, marquee and blink |
-| 📝 Forms | labels for every field, names for every button |
-| 🎨 Color | text contrast 4.5:1 (3:1 for large text) measured on the rendered page, pinch zoom blocked |
-| 🧱 Structure | page title, headings, heading order, data tables, duplicate ids |
-| ⌨️ Navigation | empty links, vague links, skip link or main, positive tabindex, removed focus outline, iframe titles, auto refresh |
-| 🔤 Language | `lang="he"` and right to left direction |
-
-<a name="how-it-works"></a>
-## ⚙️ How it works
+</div>
 
 ```mermaid
 flowchart LR
-  A([🌐 URL]) --> P[api/fetch.js<br/>safe proxy]
-  B([📋 Pasted HTML]) --> R
-  C([📁 .html file]) --> R
-  P --> R[Sandboxed iframe<br/>real CSS, no scripts]
-  R --> E[rules.js<br/>24 checks]
-  E --> S([📊 Score and report])
-  S --> V([👁️ Live preview<br/>with highlights])
-  S --> T([📜 Statement draft])
-  style A fill:#D9F3E7,stroke:#1F7350,color:#1F4D38
-  style B fill:#D9F3E7,stroke:#1F7350,color:#1F4D38
-  style C fill:#D9F3E7,stroke:#1F7350,color:#1F4D38
-  style P fill:#FFE6DE,stroke:#E36E57,color:#2C2668
-  style R fill:#E8E4FF,stroke:#6F60F0,color:#2C2668
-  style E fill:#E8E4FF,stroke:#6F60F0,color:#2C2668
-  style S fill:#FFF1C9,stroke:#B98A1E,color:#5C4410
-  style V fill:#FBD5E0,stroke:#A03A5C,color:#5C1F33
-  style T fill:#FBD5E0,stroke:#A03A5C,color:#5C1F33
+  N0(["🌐 Address or code"])
+  N1(["🔒 Sandboxed iframe"])
+  N2(["🔍 24 rules"])
+  N3(["⚖️ Score by severity"])
+  N4(["📋 The report"])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  style N0 fill:#D4EBFB,stroke:#3A8FD0,color:#1B2D5C
+  style N1 fill:#EFEBFD,stroke:#6F63D0,color:#1B2D5C
+  style N2 fill:#DCF5EC,stroke:#2F8F6F,color:#1B2D5C
+  style N3 fill:#D4EBFB,stroke:#3A8FD0,color:#1B2D5C
+  style N4 fill:#EFEBFD,stroke:#6F63D0,color:#1B2D5C
 ```
 
-The page is rendered with its real stylesheets inside a sandboxed iframe (scripts never run), so contrast is measured on computed colors, not guessed from the HTML. Every flagged element gets an id, which is how "show on page" finds it in the preview. The proxy only fetches public http(s) pages: private and local addresses are refused, with a 12 second timeout, 5 redirects and a 3 MB cap.
+<div>
+
+<p align="center"><sub>The page renders without scripts, and the rules run on the DOM and the computed styles. The rules: <a href="rules.js">rules.js</a> · The UI: <a href="app.js">app.js</a></sub></p>
 
 <a name="tech-stack"></a>
-## 🧰 Tech stack
+<p align="center"><a href="#run-locally"><img src="docs/readme/stack-en.svg" width="100%" alt="Tech stack"></a></p>
 
-<p>
-<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-D9F3E7?style=for-the-badge&logo=javascript&logoColor=1F7350" alt="JavaScript"></a>
-<a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-D9F3E7?style=for-the-badge&logo=nodedotjs&logoColor=1F7350" alt="Node.js"></a>
-<a href="https://vercel.com/docs/functions"><img src="https://img.shields.io/badge/Vercel_Functions-DAD5FF?style=for-the-badge&logo=vercel&logoColor=5548C8" alt="Vercel Functions"></a>
-<a href="https://www.w3.org/TR/WCAG20/"><img src="https://img.shields.io/badge/WCAG_2.0_AA-FBD5E0?style=for-the-badge&logo=w3c&logoColor=A03A5C" alt="WCAG 2.0 AA"></a>
-<a href="https://playwright.dev/python/"><img src="https://img.shields.io/badge/Playwright_tests-FFD5C9?style=for-the-badge&logo=playwright&logoColor=A8483A" alt="Playwright tests"></a>
+<p align="center">
+<a href="https://noyaadivi.github.io/negishon/"><img src="https://img.shields.io/badge/HTML5-D4EBFB?style=for-the-badge&logo=html5&logoColor=1B2D5C" alt="HTML5"></a>
+<a href="https://noyaadivi.github.io/negishon/"><img src="https://img.shields.io/badge/CSS3-D4EBFB?style=for-the-badge&logo=css&logoColor=1B2D5C" alt="CSS3"></a>
+<a href="https://noyaadivi.github.io/negishon/"><img src="https://img.shields.io/badge/Vanilla_JS-D4EBFB?style=for-the-badge&logo=javascript&logoColor=1B2D5C" alt="Vanilla JS"></a>
+<a href="https://noyaadivi.github.io/negishon/"><img src="https://img.shields.io/badge/WCAG_2.0_AA-DCF5EC?style=for-the-badge&logo=w3c&logoColor=22745A" alt="WCAG 2.0 AA"></a>
+<a href="https://noyaadivi.github.io/negishon/"><img src="https://img.shields.io/badge/iframe_sandbox-DCF5EC?style=for-the-badge&logo=googlechrome&logoColor=22745A" alt="iframe sandbox"></a>
+<a href="https://noyaadivi.github.io/negishon/"><img src="https://img.shields.io/badge/PWA-EFEBFD?style=for-the-badge&logo=pwa&logoColor=5A4FC0" alt="PWA"></a>
+<a href="https://noyaadivi.github.io/negishon/"><img src="https://img.shields.io/badge/GitHub_Pages-FDE8EC?style=for-the-badge&logo=githubpages&logoColor=B2465E" alt="GitHub Pages"></a>
 </p>
 
-No framework and no npm packages: the app is plain HTML, CSS and JavaScript, and the server is one Node function.
-
 <a name="run-locally"></a>
-## 🚀 Run locally
+<p align="center"><a href="#contact"><img src="docs/readme/run-en.svg" width="100%" alt="Run it yourself"></a></p>
 
-1. Install [Node.js 18+](https://nodejs.org).
-2. Double-click **`start.bat`** (or run `node server.js`). Negishon opens at `http://localhost:5180`.
+1. Get the code: click **Code** above and then **Download ZIP**, or `git clone https://github.com/NoyaAdivi/negishon.git`
+2. In the folder run any static server, for example `npx serve .` or `python -m http.server`
+3. Open the address it prints in the browser, and that's it. No build step and no dependencies.
 
-> [!TIP]
-> To publish it, import the repo in [Vercel](https://vercel.com/new) with the framework preset **Other**. The `api/` folder becomes the scan function automatically.
-
-<details>
-<summary><b>🧪 Tests</b></summary>
-
-```bash
-pip install -r requirements-dev.txt
-python -m playwright install chromium
-pytest
-```
-A real Chrome scans the demo site and a clean page, checks the contrast math (4.48:1 fails, 4.54:1 passes), the "show on page" highlight, and that the proxy refuses private addresses.
-</details>
+</div>
 
 <details>
 <summary><b>📂 Project structure</b></summary>
 
 ```
-├── index.html            app shell, accessibility menu
-├── api/fetch.js          serverless proxy with SSRF protection
-├── server.js             local server, no packages
-├── static/
-│   ├── rules.js          the 24 checks and the scoring
-│   ├── app.js            router, scanning, report, history, statement generator
-│   ├── a11y.js           draggable accessibility menu and dark mode
-│   ├── motion.js         scroll reveals and card spotlight
-│   ├── style.css         pastel design system
-│   └── demo/index.html   a bakery site with planted problems
-├── tests/                pytest and Playwright
-└── docs/                 README images
+negishon/
+├── index.html            App shell
+├── app.js                Check, report, history, guide
+├── rules.js              24 rules and the score
+├── demo.html             Demo site, broken on purpose
+├── styles.css            Nestly design, animations, dark mode
+├── app.css               Components of this site
+├── core.js               Navigation, sheets, language, toasts
+├── noya-kit.js           Draggable accessibility button + dark mode
+├── noya-app.js           FAQ, installable app
+├── fx.js                 Ripples, sparkles, motion
+├── faq.js                The questions and answers
+├── sw.js                 Service Worker for offline
+├── manifest.webmanifest  Install settings
+├── logo.svg              Animated logo
+└── docs/                 README graphics
 ```
+
 </details>
 
-> [!NOTE]
-> Automatic checks cover part of SI 5568. Negishon does not replace an accessibility consultant or legal advice.
+<details>
+<summary><b>🙏 Credits</b></summary>
+
+פרוקסי: [allorigins](https://allorigins.win) ו־[corsproxy.io](https://corsproxy.io) · הנחיות [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) · Fonts [Rubik](https://fonts.google.com/specimen/Rubik) and [Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL OFL) · Design based on [Nestly](https://github.com/NoyaAdivi/nestly)
+</details>
+
+<div>
+
+<a name="contact"></a>
+<p align="center"><a href="https://www.linkedin.com/in/noya-adivi/"><img src="docs/readme/footer-en.svg" width="100%" alt="Built by Noya Adivi"></a></p>
 
 <p align="center">
-  <a href="https://github.com/NoyaAdivi/negishon"><img src="https://img.shields.io/badge/Star_Negishon-FFD5C9?style=for-the-badge&logo=github&logoColor=A8483A" alt="Star Negishon"></a>
-  <a href="https://www.linkedin.com/in/noya-adivi/"><img src="https://img.shields.io/badge/LinkedIn-DAD5FF?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzU1NDhDOCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="LinkedIn"></a>
-  <a href="https://noyaadivi.github.io/noya-website"><img src="https://img.shields.io/badge/Portfolio-D9F3E7?style=for-the-badge&logo=githubpages&logoColor=1F7350" alt="Portfolio"></a>
-  <a href="https://github.com/NoyaAdivi"><img src="https://img.shields.io/badge/More_projects-FBD5E0?style=for-the-badge&logo=github&logoColor=A03A5C" alt="More projects"></a>
+  <a href="https://noyaadivi.github.io/negishon/"><img src="https://img.shields.io/badge/Open_Negishon-D4EBFB?style=for-the-badge&logo=googlechrome&logoColor=1B2D5C" alt="Open Negishon"></a>
+  <a href="https://www.linkedin.com/in/noya-adivi/"><img src="https://img.shields.io/badge/LinkedIn-EFEBFD?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzVBNEZDMCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="LinkedIn"></a>
+  <a href="https://noyaadivi.github.io/noya-website"><img src="https://img.shields.io/badge/Portfolio-DCF5EC?style=for-the-badge&logo=githubpages&logoColor=22745A" alt="Portfolio"></a>
+  <a href="https://github.com/NoyaAdivi"><img src="https://img.shields.io/badge/More_projects-FDE8EC?style=for-the-badge&logo=github&logoColor=B2465E" alt="More projects"></a>
 </p>
+
+</div>

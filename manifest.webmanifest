@@ -1,0 +1,31 @@
+{
+  "name": "Negishon · בודק נגישות לאתרים",
+  "short_name": "Negishon",
+  "description": "Negishon: בודקים אתר מול התקן הישראלי לנגישות ומקבלים דוח בעברית עם מה לתקן ואיך.",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5faff",
+  "theme_color": "#F5FAFF",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
