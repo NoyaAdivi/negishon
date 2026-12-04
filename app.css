@@ -65,3 +65,28 @@ mark{ background:var(--sky-m); color:inherit; border-radius:5px; padding:0 2px }
 .mini-score{ flex:none; width:44px; height:44px; border-radius:14px; display:grid; place-items:center; font:700 1.1rem var(--head); background:var(--sky-l); color:var(--navy) }
 .mini-score.s-fail{ background:var(--blush); color:var(--blush-d) } .mini-score.s-pass{ background:var(--mint); color:var(--mint-d) }
 .rule-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:8px } .rule-grid span{ display:flex; align-items:center; gap:8px; font-size:.9rem }
+
+/* =========================================================
+   Negishon · its own look (palette, type, shapes, motion)
+   ========================================================= */
+:root{ --navy:#1a1446; --navy-2:#3b2fa0; --sky:#8a7cff; --sky-d:#4433cc; --sky-m:#e4e0ff; --sky-l:#f4f2ff; --teal:#0a7584; --mint:#d6f6fa; --mint-d:#0a7584; --sand:#ffe2f1; --sand-d:#b42a72; --coral:#b93a27; --coral-l:#ffe3de; --lilac:#ffe2f1; --lilac-d:#b42a72; --blush:#ffe3de; --blush-d:#b93a27; --bg:#f8f7ff; --bg2:#eeecff; --ink:#1a1446; --muted:#4d4873; --line:#e1defa; --line-2:#c7c1f3; --grad:linear-gradient(120deg,#d4ceff,#c0eff6,#ffd2e9); --grad-2:linear-gradient(120deg,#8a7cff,#36c2d6,#ef78b5,#8a7cff); --fx-bar:linear-gradient(90deg,#8a7cff,#36c2d6,#ef78b5,#8a7cff); --press:0 4px 0 #bdb4f5 }
+:root{ --font:"Noto Sans Hebrew",system-ui,sans-serif; --head:"Noto Sans Hebrew",system-ui,sans-serif; --r:18px; --r-sm:12px }
+html[data-theme="dark"]{ --navy:#f3f1ff; --navy-2:#c8c0ff; --sky:#a99dff; --sky-d:#a99dff; --sky-m:#2e2766; --sky-l:#1e1a46; --teal:#62e0f0; --mint:#103a40; --mint-d:#62e0f0; --sand:#40193a; --sand-d:#ff8fc8; --coral:#ff9f8f; --coral-l:#42201b; --lilac:#40193a; --lilac-d:#ff8fc8; --blush:#42201b; --blush-d:#ff9f8f; --bg:#0f0c26; --bg2:#151133; --ink:#f3f1ff; --muted:#bdb6e6; --line:#2b2560; --line-2:#3a3280; --grad:linear-gradient(120deg,#6e5ff0,#2aa9bc,#d65e9c); --grad-2:linear-gradient(120deg,#8a7cff,#36c2d6,#ef78b5,#8a7cff); --fx-bar:linear-gradient(90deg,#8a7cff,#36c2d6,#ef78b5,#8a7cff); --card:rgba(26,21,62,.92); --solid:#1c1742 }
+.blobs span:nth-child(1){ background:#dcd6ff!important }
+.blobs span:nth-child(2){ background:#c9f1f7!important }
+.blobs span:nth-child(3){ background:#ffdcee!important }
+.blobs span:nth-child(4){ background:#ece9ff!important }
+.bg::after{ background:conic-gradient(from 0deg at 50% 50%,#8a7cff33,#36c2d633,#ef78b533,#8a7cff33)!important }
+::selection{ background:#e4e0ff; color:#1a1446 }
+
+/* Negishon: clarity first. Strong contrast, thick focus rings and a scan line over the main card */
+html{ font-size:104% }
+:focus-visible{ outline:4px solid var(--mint-d)!important; outline-offset:3px!important; box-shadow:0 0 0 8px color-mix(in srgb,var(--mint-d) 22%,transparent)!important }
+.bg{ background-image:repeating-radial-gradient(circle at 85% 15%,transparent 0 38px,color-mix(in srgb,var(--line) 80%,transparent) 38px 39px)!important; background-size:auto!important }
+.card.hero,#dyn > section.card:first-of-type{ position:relative; overflow:hidden }
+.card.hero::after,#dyn > section.card:first-of-type::after{ content:""; position:absolute; inset-inline:0; top:0; height:40%; pointer-events:none;
+  background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--mint-d) 14%,transparent) 70%,color-mix(in srgb,var(--mint-d) 45%,transparent) 100%);
+  border-bottom:2px solid color-mix(in srgb,var(--mint-d) 55%,transparent); animation:ng-scan 3.8s 1s ease-in-out infinite; transform:translateY(-110%) }
+@keyframes ng-scan{ 0%{ transform:translateY(-110%) } 55%,100%{ transform:translateY(260%) } }
+h1,h2,h3{ font-weight:800 }
+a{ text-underline-offset:3px }
