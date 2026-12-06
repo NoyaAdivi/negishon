@@ -98,7 +98,8 @@
       <ul>
         <li><a href="noya-kit.js"><b>A draggable accessibility button</b></a></li>
         <li><b>Dark mode</b>, Hebrew and English</li>
-        <li>The <a href="styles.css"><b>Nestly</b></a> design</li>
+        <li>Its own <a href="theme.css"><b>scanner and focus design</b></a>: the current page wears a keyboard focus ring, cards have soft wide outlines, and a scanner passes over a web page and fills the score ring</li>
+        <li>A <b>fixed menu</b> that stays in the same place on every page, with one settings button for language, dark mode and help</li>
         <li><a href="faq.js"><b>A searchable FAQ</b></a></li>
       </ul>
     </td>
@@ -163,8 +164,10 @@ negishon/
 ├── app.js                Check, report, history, guide
 ├── rules.js              24 rules and the score
 ├── demo.html             Demo site, broken on purpose
-├── styles.css            Nestly design, animations, dark mode
+├── styles.css            Shared layout, fixed menu, dark mode
 ├── app.css               Components of this site
+├── theme.css             The site's own design
+├── theme.js              The motion of that design
 ├── core.js               Navigation, sheets, language, toasts
 ├── noya-kit.js           Draggable accessibility button + dark mode
 ├── noya-app.js           FAQ, installable app
@@ -181,7 +184,7 @@ negishon/
 <details>
 <summary><b>🙏 Credits</b></summary>
 
-Page fetching: [own Vercel function](api/fetch.js) with [allorigins](https://allorigins.win) as a backup · Guidelines [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) · Fonts [Rubik](https://fonts.google.com/specimen/Rubik) and [Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL OFL) · Design based on [Nestly](https://github.com/NoyaAdivi/nestly)
+Page fetching: [own Vercel function](api/fetch.js) with [allorigins](https://allorigins.win) as a backup · Guidelines [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) · Fonts [Fredoka](https://fonts.google.com/specimen/Fredoka) and [Noto Sans Hebrew](https://fonts.google.com/specimen/Noto+Sans+Hebrew) (SIL OFL) · Design based on [Nestly](https://github.com/NoyaAdivi/nestly)
 </details>
 
 <div>

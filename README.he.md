@@ -98,7 +98,8 @@
       <ul>
         <li><a href="noya-kit.js"><b>כפתור נגישות שאפשר להזיז</b></a></li>
         <li><b>מצב כהה</b>, עברית ואנגלית</li>
-        <li>עיצוב <a href="styles.css"><b>Nestly</b></a></li>
+        <li><a href="theme.css"><b>עיצוב סורק ופוקוס</b></a> משלו: הדף הנוכחי מסומן בטבעת פוקוס של מקלדת, לכרטיסים מסגרת רכה ורחבה, וסורק עובר על דף אינטרנט וממלא את טבעת הציון</li>
+        <li><b>תפריט קבוע</b> שנשאר באותו מקום בכל עמוד, עם כפתור הגדרות אחד לשפה, מצב כהה ועזרה</li>
         <li><a href="faq.js"><b>שאלות נפוצות עם חיפוש</b></a></li>
       </ul>
     </td>
@@ -163,8 +164,10 @@ negishon/
 ├── app.js                בדיקה, דוח, היסטוריה, מדריך
 ├── rules.js              24 כללי התקן וחישוב הציון
 ├── demo.html             אתר לדוגמה עם בעיות בכוונה
-├── styles.css            עיצוב Nestly, אנימציות, מצב כהה
+├── styles.css            מבנה משותף, תפריט קבוע, מצב כהה
 ├── app.css               רכיבים של האתר הזה
+├── theme.css             העיצוב הייחודי של האתר
+├── theme.js              האנימציות של העיצוב
 ├── core.js               ניווט, חלונות, שפה, הודעות
 ├── noya-kit.js           כפתור נגישות שאפשר להזיז + מצב כהה
 ├── noya-app.js           שאלות נפוצות, התקנה כאפליקציה
@@ -181,7 +184,7 @@ negishon/
 <details dir="rtl">
 <summary><b>🙏 קרדיטים</b></summary>
 
-הבאת עמודים: [פונקציה משלנו ב־Vercel](api/fetch.js) ו־[allorigins](https://allorigins.win) כגיבוי · הנחיות [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) · גופנים [Rubik](https://fonts.google.com/specimen/Rubik) ו־[Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL OFL) · העיצוב מבוסס על [Nestly](https://github.com/NoyaAdivi/nestly)
+הבאת עמודים: [פונקציה משלנו ב־Vercel](api/fetch.js) ו־[allorigins](https://allorigins.win) כגיבוי · הנחיות [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) · גופנים [Fredoka](https://fonts.google.com/specimen/Fredoka) ו־[Noto Sans Hebrew](https://fonts.google.com/specimen/Noto+Sans+Hebrew) (SIL OFL) · העיצוב מבוסס על [Nestly](https://github.com/NoyaAdivi/nestly)
 </details>
 
 <div dir="rtl">

@@ -1,0 +1,91 @@
+/* =====================================================================
+   Negishon · "Scanner and focus" design
+   Lavender and aqua with the language of accessibility itself: the menu
+   shows the current page with a keyboard focus ring, cards carry a thick
+   friendly outline, and in the greeting a scanner passes over a web page,
+   marks what works and what needs fixing, and the score ring fills up.
+   ===================================================================== */
+:root{
+  --n-card:#ffffff; --n-ink:#1a1446; --n-line:#e1defa;
+  --n-lav:#ebe7ff; --n-lav-d:#4b3cc9; --n-aqua:#d2f4f8; --n-aqua-d:#0a7584; --n-pink:#ffe0ef; --n-pink-d:#b42a72; --n-mint:#d8f5e6; --n-mint-d:#1f7a52; --n-butter:#fff0b5; --n-butter-d:#8d6a00;
+  --t-display:"Fredoka","Noto Sans Hebrew",system-ui,sans-serif;
+  --nav-bg:#fbfaff; --nav-ink:#1a1446; --nav-muted:#55507a; --nav-line:#e1defa; --nav-on:#ebe7ff; --nav-on-ink:#2a1f8f; --nav-hover:#f3f1ff;
+}
+html[data-theme="dark"]{
+  --n-card:#1a1838; --n-ink:#f1efff; --n-line:#2f2b5c;
+  --n-lav:#2b2660; --n-lav-d:#b4a9ff; --n-aqua:#123a40; --n-aqua-d:#7fe0ee; --n-pink:#42203a; --n-pink-d:#ffa3cf; --n-mint:#163a2c; --n-mint-d:#8fe3bd; --n-butter:#3d3415; --n-butter-d:#ffd76a;
+  --nav-bg:#141230; --nav-ink:#f1efff; --nav-muted:#aba6d3; --nav-line:#2a2654; --nav-on:#2b2660; --nav-on-ink:#efeaff; --nav-hover:#1c1940;
+}
+body{ background:radial-gradient(900px 600px at 100% 0,#e7e2ff 0,transparent 60%),radial-gradient(800px 600px at 0 100%,#d9f6f9 0,transparent 60%),#f8f7ff!important }
+html[data-theme="dark"] body{ background:radial-gradient(900px 600px at 100% 0,#221c52 0,transparent 60%),radial-gradient(800px 600px at 0 100%,#0f2d33 0,transparent 60%),#100e24!important }
+.bg{ background:none!important } .blobs,.spark{ display:none!important }
+.floaty{ opacity:.25!important; animation:n-float 13s ease-in-out infinite!important } @keyframes n-float{ 50%{ transform:translateY(-18px) } }
+
+h1,h2,h3,.brand-txt b{ font-family:var(--t-display)!important; font-weight:600!important }
+
+/* the menu: the page you are on wears a keyboard focus ring */
+.tnav.on,.tab.on{ outline:3px dashed var(--n-lav-d)!important; outline-offset:2px }
+.tab.on{ outline-offset:-3px }
+@media (min-width:880px){ .topnav{ gap:10px!important; padding:4px!important } }
+
+
+/* ---------- hero: the greeting beside its animated scene (added by theme.js) ---------- */
+.hello.t-hello{ display:grid; grid-template-columns:minmax(0,1fr); gap:6px; padding:22px!important; margin-top:14px; overflow:hidden; isolation:isolate }
+.hello.t-hello .hello-art,.hello.t-hello .mk-scene{ display:none!important }
+.hello.t-hello h1{ font-size:clamp(1.65rem,5.6vw,2.45rem)!important; line-height:1.15!important }
+.t-scene{ position:relative; height:176px; margin-top:6px; pointer-events:none }
+.t-scene svg{ width:100%; height:100%; display:block; overflow:visible }
+.t-scene text{ font-family:var(--t-display); }
+@media (min-width:880px){
+  .hello.t-hello{ grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); grid-template-areas:"d s" "h s" "p s"; column-gap:32px; align-items:center; padding:30px!important }
+  .hello.t-hello .date{ grid-area:d; justify-self:start } .hello.t-hello h1{ grid-area:h } .hello.t-hello .sub{ grid-area:p; align-self:start }
+  .t-scene{ grid-area:s; height:220px; margin:0 }
+}
+/* entrance: sections rise one after the other, only when you move to another screen */
+.t-enter .view > *{ animation:t-in .55s cubic-bezier(.2,.8,.3,1) both!important }
+.t-enter .view > :nth-child(2){ animation-delay:.07s!important } .t-enter .view > :nth-child(3){ animation-delay:.14s!important }
+.t-enter .view > :nth-child(4){ animation-delay:.21s!important } .t-enter .view > :nth-child(n+5){ animation-delay:.28s!important }
+@keyframes t-in{ from{ opacity:0; transform:translateY(18px) } to{ opacity:1; transform:none } }
+.t-enter .t-pop{ animation:t-pop .6s cubic-bezier(.34,1.56,.64,1) both .25s }
+@keyframes t-pop{ from{ opacity:0; transform:scale(.6) } }
+/* the shared shell's small hover jumps are off: buttons only press down a little */
+.btn:hover,.btn.soft:hover,.btn.primary:hover,.chip:hover,.link-btn:hover,.i-btn:hover,.set-row:hover,.stat:hover,.feat:hover{ transform:none!important }
+.btn:active,.chip:active,.i-btn:active{ transform:translateY(2px)!important }
+.btn.primary::after{ display:none!important }
+
+.hello.t-hello{ background:var(--n-card); border:3px solid var(--n-line); border-radius:28px; box-shadow:0 18px 30px -24px rgba(26,20,70,.45) }
+.hello .date{ background:var(--n-aqua)!important; color:var(--n-aqua-d)!important }
+.n-beam{ animation:n-scan 7s ease-in-out infinite }
+@keyframes n-scan{ 0%{ transform:translateY(44px); opacity:0 } 6%{ opacity:1 } 60%{ transform:translateY(196px); opacity:1 } 66%,100%{ transform:translateY(196px); opacity:0 } }
+.n-b{ transform-box:fill-box; transform-origin:center; animation:7s cubic-bezier(.34,1.56,.64,1) infinite }
+.n-b.b1{ animation-name:n-b1 } .n-b.b2{ animation-name:n-b2 } .n-b.b3{ animation-name:n-b3 }
+@keyframes n-b1{ 0%,12%{ transform:scale(0) } 18%,88%{ transform:scale(1) } 96%,100%{ transform:scale(0) } }
+@keyframes n-b2{ 0%,32%{ transform:scale(0) } 38%,88%{ transform:scale(1) } 96%,100%{ transform:scale(0) } }
+@keyframes n-b3{ 0%,50%{ transform:scale(0) } 56%,88%{ transform:scale(1) } 96%,100%{ transform:scale(0) } }
+.n-ring{ animation:n-ring 7s ease infinite } @keyframes n-ring{ 0%,10%{ stroke-dashoffset:195 } 62%,90%{ stroke-dashoffset:16 } 100%{ stroke-dashoffset:195 } }
+.n-focus{ animation:n-focus 1.6s linear infinite } @keyframes n-focus{ to{ stroke-dashoffset:-22 } }
+.n-sym{ animation:n-sym 4s ease-in-out infinite } @keyframes n-sym{ 0%,100%{ transform:translate(46px,30px) } 50%{ transform:translate(46px,21px) rotate(-8deg) } }
+
+/* cards: soft, wide outlines like focus rings */
+.card,.stat{ background:var(--n-card)!important; border:3px solid var(--n-line)!important; border-radius:24px!important; box-shadow:0 14px 26px -22px rgba(26,20,70,.45)!important }
+.card:focus-within{ border-color:color-mix(in srgb,var(--n-lav-d) 45%,transparent)!important }
+.stat .n{ font-family:var(--t-display)!important; color:var(--n-lav-d)!important }
+.stat:nth-child(2) .n{ color:var(--n-aqua-d)!important } .stat:nth-child(3) .n{ color:var(--n-pink-d)!important }
+.ring .fg{ stroke:var(--n-lav-d)!important } .ring .bgc{ stroke:var(--n-lav)!important }
+.list .item{ background:var(--n-card)!important; border:2px solid var(--n-line)!important; border-radius:18px!important; box-shadow:none!important }
+.mini-score{ border-radius:50%!important; background:var(--n-lav)!important; color:var(--n-lav-d)!important; border:3px solid color-mix(in srgb,var(--n-lav-d) 30%,transparent) }
+.btn{ border-radius:999px!important }
+.btn.primary,.top-add{ background:var(--n-lav)!important; color:#2a1f8f!important; border:2px solid color-mix(in srgb,var(--n-lav-d) 40%,transparent)!important; box-shadow:0 3px 0 color-mix(in srgb,var(--n-lav-d) 30%,transparent)!important }
+html[data-theme="dark"] .btn.primary{ color:#efeaff!important }
+.btn.soft{ background:var(--n-card)!important; border:2px solid var(--n-line)!important; box-shadow:none!important }
+.btn:focus-visible,.chip:focus-visible,.cfg-row:focus-visible{ outline:3px dashed var(--n-lav-d)!important; outline-offset:3px }
+.chip[aria-pressed="true"]{ background:var(--n-aqua)!important; color:var(--n-aqua-d)!important; border-color:color-mix(in srgb,var(--n-aqua-d) 35%,transparent)!important; box-shadow:none!important }
+.fab{ border-radius:50%!important; background:var(--n-lav)!important; color:#2a1f8f!important; box-shadow:0 4px 0 color-mix(in srgb,var(--n-lav-d) 35%,transparent)!important }
+.page-h h1::after{ height:5px!important; background:var(--n-aqua-d)!important; border-radius:5px }
+.t-enter .card,.t-enter .stat{ animation-name:n-in!important }
+@keyframes n-in{ from{ opacity:0; transform:scale(.96); outline:3px dashed transparent } 60%{ outline:3px dashed color-mix(in srgb,var(--n-lav-d) 40%,transparent); outline-offset:4px } to{ opacity:1; transform:none; outline:3px dashed transparent } }
+.feat{ border:3px solid var(--n-line)!important; border-radius:24px!important; box-shadow:none!important }
+
+/* ---------- calm modes ---------- */
+@media (prefers-reduced-motion:reduce){ .t-scene *,.t-bgfx *,.t-enter .view > *{ animation:none!important } }
+html.nk-still .t-scene *,html.nk-still .t-bgfx *,html.nk-still .t-enter .view > *{ animation:none!important }
