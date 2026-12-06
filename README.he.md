@@ -184,7 +184,7 @@ negishon/
 <details dir="rtl">
 <summary><b>🙏 קרדיטים</b></summary>
 
-הבאת עמודים: [פונקציה משלנו ב־Vercel](api/fetch.js) ו־[allorigins](https://allorigins.win) כגיבוי · הנחיות [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) · גופנים [Fredoka](https://fonts.google.com/specimen/Fredoka) ו־[Noto Sans Hebrew](https://fonts.google.com/specimen/Noto+Sans+Hebrew) (SIL OFL) · העיצוב מבוסס על [Nestly](https://github.com/NoyaAdivi/nestly)
+הבאת עמודים: [פונקציה משלנו ב־Vercel](api/fetch.js) ו־[allorigins](https://allorigins.win) כגיבוי · הנחיות [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) · גופנים [Rubik](https://fonts.google.com/specimen/Rubik) ו־[Varela Round](https://fonts.google.com/specimen/Varela+Round) (SIL OFL) · העיצוב מבוסס על [Nestly](https://github.com/NoyaAdivi/nestly)
 </details>
 
 <div dir="rtl">

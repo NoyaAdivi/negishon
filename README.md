@@ -184,7 +184,7 @@ negishon/
 <details>
 <summary><b>🙏 Credits</b></summary>
 
-Page fetching: [own Vercel function](api/fetch.js) with [allorigins](https://allorigins.win) as a backup · Guidelines [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) · Fonts [Fredoka](https://fonts.google.com/specimen/Fredoka) and [Noto Sans Hebrew](https://fonts.google.com/specimen/Noto+Sans+Hebrew) (SIL OFL) · Design based on [Nestly](https://github.com/NoyaAdivi/nestly)
+Page fetching: [own Vercel function](api/fetch.js) with [allorigins](https://allorigins.win) as a backup · Guidelines [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) · Fonts [Rubik](https://fonts.google.com/specimen/Rubik) and [Varela Round](https://fonts.google.com/specimen/Varela+Round) (SIL OFL) · Design based on [Nestly](https://github.com/NoyaAdivi/nestly)
 </details>
 
 <div>
