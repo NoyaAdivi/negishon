@@ -26,7 +26,7 @@ h1,h2,h3,.brand-txt b{ font-family:var(--t-display)!important; font-weight:600!i
 /* the menu: the page you are on wears a keyboard focus ring */
 .tnav.on,.tab.on{ outline:3px dashed var(--n-lav-d)!important; outline-offset:2px }
 .tab.on{ outline-offset:-3px }
-@media (min-width:880px){ .topnav{ gap:10px!important; padding:4px!important } }
+@media (min-width:880px){ .topnav{ gap:10px!important } }
 
 
 /* ---------- hero: the greeting beside its animated scene (added by theme.js) ---------- */
