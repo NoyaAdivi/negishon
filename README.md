@@ -60,7 +60,7 @@
     <td valign="top" width="33%">
       <p><b>🌐 Three ways to check</b></p>
       <ul>
-        <li><a href="app.js"><b>A website address</b></a> through a proxy</li>
+        <li><a href="api/fetch.js"><b>A website address</b></a> through its own small fetcher</li>
         <li><b>Paste HTML</b> code</li>
         <li><b>An HTML file</b> from your computer</li>
         <li>A <b>demo site</b> broken on purpose</li>
@@ -181,7 +181,7 @@ negishon/
 <details>
 <summary><b>🙏 Credits</b></summary>
 
-פרוקסי: [allorigins](https://allorigins.win) ו־[corsproxy.io](https://corsproxy.io) · הנחיות [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) · Fonts [Rubik](https://fonts.google.com/specimen/Rubik) and [Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL OFL) · Design based on [Nestly](https://github.com/NoyaAdivi/nestly)
+Page fetching: [own Vercel function](api/fetch.js) with [allorigins](https://allorigins.win) as a backup · Guidelines [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) · Fonts [Rubik](https://fonts.google.com/specimen/Rubik) and [Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL OFL) · Design based on [Nestly](https://github.com/NoyaAdivi/nestly)
 </details>
 
 <div>

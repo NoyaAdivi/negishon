@@ -5,7 +5,12 @@
   'use strict';
   const K = () => window.Core;
   const N = () => window.Negishon;
-  const PROXIES = [u => `https://api.allorigins.win/raw?url=${encodeURIComponent(u)}`, u => `https://corsproxy.io/?url=${encodeURIComponent(u)}`];
+  // Our own fetcher on Vercel comes first (api/fetch.js in this repo); allorigins is only a backup
+  const OWN_PROXY = 'https://negishon.vercel.app/api/fetch';
+  const PROXIES = [
+    { url: u => `${OWN_PROXY}?url=${encodeURIComponent(u)}` },
+    { url: u => `https://api.allorigins.win/get?url=${encodeURIComponent(u)}`, json: true }
+  ];
   const EN_T = { statement: 'No accessibility statement', 'img-alt': 'Images without alt text', 'img-alt-quality': 'Alt text that says nothing', 'form-label': 'Form fields without a label', 'button-name': 'Buttons without a name', 'link-name': 'Empty links', 'link-vague': 'Links that are too vague', contrast: 'Color contrast too low', zoom: 'Zoom is blocked on phones', title: 'The page has no title', headings: 'No headings on the page', 'heading-order': 'Broken heading order', lang: 'Page language not set right', dir: 'Hebrew page without right to left', skip: 'No way to skip the menu', tabindex: 'Positive tabindex breaks keyboard order', focus: 'Focus outline was removed', 'iframe-title': 'Frames without a title', captions: 'Videos without captions', autoplay: 'Sound that plays by itself', moving: 'Moving or blinking text without a stop', refresh: 'The page refreshes or redirects by itself', 'dup-id': 'Duplicate ids', tables: 'Data tables without headers' };
   const SEV_EN = { critical: 'Critical', serious: 'Serious', moderate: 'Moderate', minor: 'Minor' };
   let reports = [], cur = null, mode = 'url', fCat = 'fail', busy = false;
@@ -18,7 +23,15 @@
   async function fetchHtml(url) {
     let last;
     for (const p of PROXIES) {
-      try { const r = await fetch(p(url), { signal: AbortSignal.timeout(20000) }); if (r.ok) { const t = await r.text(); if (/<html|<body|<div|<head/i.test(t)) return t; } last = new Error('HTTP ' + r.status); } catch (e) { last = e; }
+      try {
+        const r = await fetch(p.url(url), { signal: AbortSignal.timeout(20000) });
+        if (r.ok) {
+          let t = await r.text();
+          if (p.json) { try { t = JSON.parse(t).contents || ''; } catch { t = ''; } }
+          if (/<html|<body|<div|<head/i.test(t)) return t;
+        }
+        last = new Error('HTTP ' + r.status);
+      } catch (e) { last = e; }
     }
     throw last || new Error('fetch');
   }
@@ -134,7 +147,7 @@
     title: ['Negishon · בודק נגישות לאתרים', 'Negishon · Website accessibility checker'],
     desc: ['Negishon: בודקים אתר מול התקן הישראלי לנגישות ומקבלים דוח בעברית עם מה לתקן ואיך.', 'Negishon: check a website against the Israeli accessibility standard and get a report of what to fix and how.'],
     tagline: ['בודקים אתר מול התקן הישראלי ומקבלים דוח ברור', 'Check a site against the Israeli standard and get a clear report'],
-    privacy: { he: 'הדוחות נשמרים רק בדפדפן שלך. כשבודקים כתובת, העמוד מובא דרך שירות פרוקסי ציבורי (allorigins או corsproxy) כי דפדפנים לא מאפשרים לקרוא אתרים אחרים ישירות. קוד שמדביקים או קובץ שבוחרים לא יוצאים מהמכשיר.', en: 'Reports are kept only in your browser. When you check an address, the page is fetched through a public proxy (allorigins or corsproxy) because browsers do not let a site read other sites directly. Pasted code or a chosen file never leaves your device.' },
+    privacy: { he: 'הדוחות נשמרים רק בדפדפן שלך. כשבודקים כתובת, העמוד מובא דרך שירות קטן של Negishon (ואם הוא לא זמין, דרך allorigins) כי דפדפנים לא מאפשרים לקרוא אתרים אחרים ישירות. השירות רק מביא את העמוד ולא שומר אותו. קוד שמדביקים או קובץ שבוחרים לא יוצאים מהמכשיר.', en: 'Reports are kept only in your browser. When you check an address, the page is fetched through Negishon\'s own small fetcher (or allorigins as a backup) because browsers do not let a site read other sites directly. The fetcher only passes the page along and keeps nothing. Pasted code or a chosen file never leaves your device.' },
     terms: { he: 'הבדיקה האוטומטית לא מחליפה בדיקה של מורשה נגישות ואינה אישור משפטי.', en: 'The automatic check does not replace an accessibility expert and is not legal approval.' },
     help: [['🌐', 'מכניסים כתובת', 'או מדביקים קוד HTML, או בוחרים קובץ.', 'Enter an address', 'Or paste HTML code, or pick a file.'],
       ['🔍', '24 כללים של התקן', 'תמונות, טפסים, ניגודיות, כותרות, מקלדת, שפה והצהרת נגישות.', '24 rules of the standard', 'Images, forms, contrast, headings, keyboard, language and the accessibility statement.'],

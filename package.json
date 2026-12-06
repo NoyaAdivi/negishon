@@ -1,0 +1,7 @@
+{
+  "name": "negishon",
+  "private": true,
+  "type": "module",
+  "description": "Static site on GitHub Pages, plus one Vercel function (api/fetch.js) that fetches pages for the URL check",
+  "engines": { "node": ">=20" }
+}

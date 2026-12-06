@@ -60,7 +60,7 @@
     <td valign="top" width="33%" dir="rtl">
       <p><b>🌐 שלוש דרכים לבדוק</b></p>
       <ul>
-        <li><a href="app.js"><b>כתובת אתר</b></a> דרך פרוקסי</li>
+        <li><a href="api/fetch.js"><b>כתובת אתר</b></a> דרך שירות קטן משלו</li>
         <li><b>הדבקת קוד</b> HTML</li>
         <li><b>קובץ HTML</b> מהמחשב</li>
         <li><b>אתר לדוגמה</b> עם בעיות בכוונה</li>
@@ -181,7 +181,7 @@ negishon/
 <details dir="rtl">
 <summary><b>🙏 קרדיטים</b></summary>
 
-פרוקסי: [allorigins](https://allorigins.win) ו־[corsproxy.io](https://corsproxy.io) · הנחיות [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) · גופנים [Rubik](https://fonts.google.com/specimen/Rubik) ו־[Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL OFL) · העיצוב מבוסס על [Nestly](https://github.com/NoyaAdivi/nestly)
+הבאת עמודים: [פונקציה משלנו ב־Vercel](api/fetch.js) ו־[allorigins](https://allorigins.win) כגיבוי · הנחיות [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) · גופנים [Rubik](https://fonts.google.com/specimen/Rubik) ו־[Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL OFL) · העיצוב מבוסס על [Nestly](https://github.com/NoyaAdivi/nestly)
 </details>
 
 <div dir="rtl">
