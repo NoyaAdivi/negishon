@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NoyaAdivi/negishon/deployments"><img src="https://img.shields.io/badge/GitHub_Pages-live-DCF5EC?labelColor=22745A&logo=githubpages&logoColor=white" alt="GitHub Pages"></a>
-  <a href="https://github.com/NoyaAdivi/negishon/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/negishon?color=D4EBFB&labelColor=1B2D5C" alt="עדכון אחרון"></a>
-  <a href="https://github.com/NoyaAdivi/negishon/search?l=javascript"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/negishon?color=EFEBFD&labelColor=5A4FC0" alt="שפה עיקרית"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-FDE8EC?labelColor=B2465E" alt="MIT"></a>
+  <a href="https://github.com/NoyaAdivi/negishon/deployments"><img src="https://img.shields.io/badge/GitHub_Pages-live-DCF5EC?labelColor=4B3FC0&logo=githubpages&logoColor=white" alt="GitHub Pages"></a>
+  <a href="https://github.com/NoyaAdivi/negishon/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/negishon?color=E2DEFF&labelColor=4B3FC0" alt="עדכון אחרון"></a>
+  <a href="https://github.com/NoyaAdivi/negishon/search?l=javascript"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/negishon?color=E2DEFF&labelColor=4B3FC0" alt="שפה עיקרית"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-FDE8EC?labelColor=4B3FC0" alt="MIT"></a>
 </p>
 
 <h3 align="center">בודק נגישות לאתרים, לפי התקן הישראלי ♿</h3>
@@ -98,7 +98,7 @@
       <ul>
         <li><a href="noya-kit.js"><b>כפתור נגישות שאפשר להזיז</b></a> בצבעים הפסטליים של האתר</li>
         <li><b>מצב כהה</b>, עברית ואנגלית</li>
-        <li><a href="theme.css"><b>עיצוב סורק ופוקוס</b></a> משלו: הדף הנוכחי מסומן בטבעת פוקוס של מקלדת, לכרטיסים מסגרת רכה ורחבה, וסורק עובר על דף אינטרנט וממלא את טבעת הציון</li>
+        <li><a href="theme.css"><b>עיצוב סורק ופוקוס</b></a> משלו: הדף הנוכחי מסומן בטבעת פוקוס של מקלדת, לכרטיסים מסגרת רכה ורחבה, וסורק עובר על דף אינטרנט וממלא את טבעת הציון. דף הבית הוא אוסף חלונות דפדפן: לכל כרטיס יש פס חלון, וקרן סורק רכה עוברת על הכרטיס העליון.</li>
         <li><b>תפריט קבוע</b> שנשאר באותו מקום בכל עמוד, עם כפתורים פשוטים לשפה, מצב כהה, עזרה ושאלות נפוצות</li>
         <li><a href="faq.js"><b>שאלות נפוצות עם חיפוש</b></a></li>
       </ul>
@@ -122,11 +122,11 @@ flowchart RL
   N1 --> N2
   N2 --> N3
   N3 --> N4
-  style N0 fill:#D4EBFB,stroke:#3A8FD0,color:#1B2D5C
-  style N1 fill:#EFEBFD,stroke:#6F63D0,color:#1B2D5C
-  style N2 fill:#DCF5EC,stroke:#2F8F6F,color:#1B2D5C
-  style N3 fill:#D4EBFB,stroke:#3A8FD0,color:#1B2D5C
-  style N4 fill:#EFEBFD,stroke:#6F63D0,color:#1B2D5C
+  style N0 fill:#E2DEFF,stroke:#4B3FC0,color:#4B3FC0
+  style N1 fill:#EFEBFD,stroke:#6F63D0,color:#4B3FC0
+  style N2 fill:#DCF5EC,stroke:#2F8F6F,color:#4B3FC0
+  style N3 fill:#E2DEFF,stroke:#4B3FC0,color:#4B3FC0
+  style N4 fill:#EFEBFD,stroke:#6F63D0,color:#4B3FC0
 ```
 
 <div dir="rtl">

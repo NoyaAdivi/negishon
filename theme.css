@@ -103,3 +103,29 @@ html[data-theme="dark"] body .nk-tab{background:#D6D0FF!important;color:#3A3345!
 
 /* polish: soft single-color buttons and readable text */
 .na-chip[aria-pressed=true]{background:#D6D0FF!important;color:#3A3345!important;border-color:transparent!important;box-shadow:0 6px 16px rgba(58,51,69,.12)!important}
+
+/* ===== Negishon signature: browser windows under a scanner ===== */
+body .hello.t-hello,body .card,body .stats > .stat{position:relative;padding-top:44px!important;border-radius:16px!important}
+body .card::before,body .stats > .stat::before{content:"";position:absolute;inset:0 0 auto 0;height:30px;border-radius:16px 16px 0 0;
+ background:radial-gradient(circle 5px at 18px 15px,#F4B6D6 95%,#0000),radial-gradient(circle 5px at 36px 15px,#FCE3A8 95%,#0000),radial-gradient(circle 5px at 54px 15px,#BFEFD9 95%,#0000),#EEEBFF;pointer-events:none}
+[dir=rtl] body .card::before,[dir=rtl] body .stats > .stat::before{background:radial-gradient(circle 5px at calc(100% - 18px) 15px,#F4B6D6 95%,#0000),radial-gradient(circle 5px at calc(100% - 36px) 15px,#FCE3A8 95%,#0000),radial-gradient(circle 5px at calc(100% - 54px) 15px,#BFEFD9 95%,#0000),#EEEBFF}
+html[data-theme="dark"] body .card::before,html[data-theme="dark"] body .stats > .stat::before{background-color:#2A2550}
+body .hello.t-hello{overflow:hidden}
+body .hello.t-hello::after{content:"";position:absolute;top:0;bottom:0;width:90px;inset-inline-start:-120px;background:linear-gradient(90deg,#0000,rgba(192,239,246,.55),#0000);pointer-events:none}
+#faq .na-item{border-radius:12px!important}
+@media (prefers-reduced-motion:no-preference){
+ body .hello.t-hello::after{animation:ng-scan 5.5s 1s ease-in-out infinite}
+ @keyframes ng-scan{0%{transform:translateX(0)}55%,100%{transform:translateX(calc(1400px * var(--ng-dir,1)))}}
+ [dir=rtl] body .hello.t-hello::after{--ng-dir:-1}
+}
+html.nk-still body .hello.t-hello::after{animation:none!important;display:none}
+
+@media (max-width:640px){
+ body .stats{grid-template-columns:1fr 1fr!important}
+ body .stats > .ring-card{grid-column:1/-1!important}
+}
+html[data-theme="dark"] body .hello.t-hello::after{background:linear-gradient(90deg,#0000,rgba(192,239,246,.16),#0000)}
+
+/* polish 2 */
+html:not([data-theme="dark"]) .na-eye,html:not([data-theme="dark"]) .na-tag{color:#4B3FC0!important}
+.to-top,.na-top{background:#E2DEFF!important;color:#4B3FC0!important;border-color:transparent!important}
