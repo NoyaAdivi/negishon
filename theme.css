@@ -129,3 +129,24 @@ html[data-theme="dark"] body .hello.t-hello::after{background:linear-gradient(90
 /* polish 2 */
 html:not([data-theme="dark"]) .na-eye,html:not([data-theme="dark"]) .na-tag{color:#4B3FC0!important}
 .to-top,.na-top{background:#E2DEFF!important;color:#4B3FC0!important;border-color:transparent!important}
+
+/* ---------- home: the check bar and the tiles use the full width ---------- */
+@media (min-width:880px){ body.view-home #dyn > .chk-card{ column-span:all!important; display:block!important } }
+@media (min-width:641px){ body.view-home .stats{ grid-template-columns:repeat(3,1fr)!important } body.view-home .stats > .ring-card{ grid-column:auto!important; grid-row:auto!important } .features{ grid-template-columns:repeat(4,1fr)!important } }
+.rule.s-fail,.rule{ border-inline-start-color:#F4B9C4!important } .set-row b,a.set-row{ text-decoration:none!important; color:inherit }
+/* ---------- other eyes ---------- */
+.eye-v{ position:relative; height:min(62vh,520px); margin-top:14px; border-radius:16px; overflow:hidden; border:2px solid var(--n-line); background:#fff } .eye-v iframe{ max-width:none!important; position:absolute; top:0; left:0; border:0; transform-origin:0 0; filter:var(--f,none); transition:filter .4s; background:#fff }
+.eye-v::after{ content:""; position:absolute; inset:0; pointer-events:none; opacity:0; transition:opacity .4s; background:radial-gradient(circle at 50% 50%,transparent 0 16%,rgba(12,10,30,.97) 34%) } .eye-v.tun::after{ opacity:1 }
+.spot{ display:flex; align-items:center; gap:10px } .spot .snippet{ flex:1; min-width:0 } .spot .btn{ flex:none; min-height:40px; padding:0 14px }
+/* ---------- fix first ---------- */
+.first ol{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px } .first li button{ width:100%; height:100%; display:flex; align-items:center; gap:12px; padding:14px; border-radius:16px; background:#F3F0FF; text-align:start; transition:translate .2s } .first li button:hover{ translate:0 -3px } .first li:nth-child(2) button{ background:#E4F8FB } .first li:nth-child(3) button{ background:#FFEFF6 }
+html[data-theme="dark"] .first li button{ background:#2a2550!important } .first i{ flex:none; width:36px; height:36px; display:grid; place-items:center; border-radius:50%; background:var(--n-card); font-style:normal; font-weight:700 } .first small{ display:block; color:var(--muted) }
+.first .up{ font-size:1.05rem; color:var(--muted) } .first .up b{ font-size:1.5rem; color:#2B7A57 } html[data-theme="dark"] .first .up b{ color:#8fe0bb }
+.delta{ margin:14px 0 0; padding:10px 14px; border-radius:12px; background:#F3F0FF } .delta.up{ background:#E1F7EB } html[data-theme="dark"] .delta{ background:#2a2550 } html[data-theme="dark"] .delta.up{ background:#1c3d30 }
+/* ---------- contrast ---------- */
+.cc-i{ display:flex; align-items:center; gap:14px; flex-wrap:wrap } .cc-i label{ display:flex; align-items:center; gap:10px; font-weight:600 } .cc-i input{ width:58px; height:58px; padding:4px; border-radius:16px; border:2px solid var(--n-line); background:var(--n-card); cursor:pointer } .cc-i input::-webkit-color-swatch{ border:0; border-radius:11px } .cc-i input::-webkit-color-swatch-wrapper{ padding:0 }
+.cc-p{ display:grid; gap:6px; margin:16px 0; padding:22px; border-radius:16px; border:2px solid var(--n-line); transition:background .25s,color .25s } .cc-p b{ font-size:1.5rem }
+.cc-r{ display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin-bottom:14px } .cc-r ul{ list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px } .cc-r li{ padding:7px 14px; border-radius:99px; background:#FFE6EB; color:#8E2B45; font-weight:600 } .cc-r li.ok{ background:#E1F7EB; color:#1F6646 } .cc-r small{ font-weight:400 } html[data-theme="dark"] .cc-r li{ background:#4a2631; color:#ffc4d1 } html[data-theme="dark"] .cc-r li.ok{ background:#1c3d30; color:#a9edcb }
+.cc-d{ display:inline-block; width:20px; height:20px; border-radius:7px; vertical-align:middle }
+@media print{ .eyes,.first,.spot .btn{ display:none!important } }
+html[data-theme="dark"] .chip .cnt{ color:#e8faff!important }

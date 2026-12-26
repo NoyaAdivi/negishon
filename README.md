@@ -25,6 +25,9 @@
   Negishon checks a website against <b>the Israeli standard SI 5568</b> (WCAG 2.0 level AA)<br>and returns <b>a clear report</b>: a score, what fails, <b>exactly where on the page</b>,<br>and a <b>before and after</b> code example for every fix.
 </p>
 
+<!-- new -->
+<p align="center"><a href="https://noyaadivi.github.io/negishon/"><b>✨ New:</b></a> 👁️ See the site through other eyes · 📍 Every issue marked on the page · 🥇 What to fix first, with the score after · 🎨 Contrast checker</p>
+
 <table align="center">
   <tr>
     <td align="center" width="25%"><a href="rules.js"><b>🔍 24 rules</b></a><br><sub>from the Israeli standard</sub></td>
